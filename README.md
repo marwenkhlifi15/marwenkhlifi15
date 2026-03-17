@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi there! 👋 I'm Marwen Khlfi<br>Software Engineer 
+Hi there! 👋 I'm Marwen Khlfi, i'm a Software Engineer with a Telecommunications Engineering degree and hands-on experience in mobile, web, and backend development through internships, part-time roles, and personal projects. Proficient in React, Node.js, Flutter, and Android (Kotlin), with a strong focus on building scalable, user-centric applications that solve real-world problems in domains such as marketplaces, ERP systems, and streaming platforms. Experienced with DevOps and cloud tooling including Docker, Kubernetes, GitLab CI, and Azure, as well as modern development practices like CI/CD and Test-Driven Development. Eager to contribute technical expertise, a strong problem-solving mindset, and a collaborative approach to a dynamic engineering team while continuously growing in modern software engineering practices.
 
 
 ## 🌐 Socials:
